@@ -8,9 +8,6 @@ https://github.com/user-attachments/assets/eab2923f-1561-4e6e-aba6-fe69814dab90
 
 Drag three sliders to turn your chameleon the color of the ground. Finish each stretch with a 90% match or a bird will carry you off.
 
-## Trailer
-
-**[Watch the 28-second trailer with sound](https://github.com/AkramAliShaik/match-or-snatch/releases/download/v1.0-media/trailer.mp4)** · [MP4 in this repo](media/trailer.mp4)
 
 ## Get the color right
 
